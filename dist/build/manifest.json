@@ -1,0 +1,20 @@
+{
+  "resources/css/statamic-video-tools.css": {
+    "file": "assets/statamic-video-tools-DS5-lnzX.css",
+    "src": "resources/css/statamic-video-tools.css",
+    "isEntry": true,
+    "name": "statamic-video-tools",
+    "names": [
+      "statamic-video-tools.css"
+    ]
+  },
+  "resources/js/statamic-video-tools.js": {
+    "file": "assets/statamic-video-tools-BYabsgAi.js",
+    "name": "statamic-video-tools",
+    "src": "resources/js/statamic-video-tools.js",
+    "isEntry": true,
+    "css": [
+      "assets/statamic-video-tools-DS5-lnzX.css"
+    ]
+  }
+}

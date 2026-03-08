@@ -1,0 +1,28 @@
+{{#
+    Video Player Template — {{ video }} self-closing tag
+
+    Publish and customize this file to change the video player HTML:
+    php artisan vendor:publish --tag=statamic-video-tools-views
+
+    Variables:
+    - sources:               Array of { url, type } — one per completed conversion
+    - attributes:            Pre-built HTML attribute string ("autoplay muted controls …")
+    - asset:                 The Statamic Asset object
+    - poster_url:            Poster image URL (from video_poster meta), or null
+    - transcript.language:   ISO language code (e.g. "en")
+    - transcript.track:      { src, srclang, label, kind, default } — for <track> element
+    - transcript.vtt_url:    WebVTT subtitle URL
+    - transcript.srt_url:    SRT subtitle URL
+    - transcript.text_url:   Plain text transcript URL
+    - transcript.formatted_url: Formatted transcript URL (with [H:MM:SS] markers)
+    - transcript.html:       Semantic HTML transcript (use with | raw for clickable timestamps)
+    - transcript.json_url:   JSON URL (word-level data)
+#}}
+<video{{ if attributes }} {{ attributes }}{{ /if }}{{ if poster_url }} poster="{{ poster_url }}"{{ /if }}>
+{{ sources }}
+  <source src="{{ url }}"{{ if type }} type="{{ type }}"{{ /if }}>
+{{ /sources }}
+{{ if transcript:track }}
+  <track kind="{{ transcript:track:kind }}" src="{{ transcript:track:src }}" srclang="{{ transcript:track:srclang }}" label="{{ transcript:track:label }}"{{ if transcript:track:default }} default{{ /if }}>
+{{ /if }}
+</video>

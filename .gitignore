@@ -1,0 +1,7 @@
+/node_modules
+/vendor
+.DS_Store
+.idea
+.vscode
+*.log
+vite.config.local.js

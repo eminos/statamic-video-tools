@@ -1,0 +1,65 @@
+{
+    "name": "eminos/statamic-video-tools",
+    "description": "Automatic video encoding, HLS adaptive streaming, AI transcription, poster extraction, and animated CP thumbnails for Statamic.",
+    "type": "statamic-addon",
+    "license": "proprietary",
+    "authors": [
+        {
+            "name": "Emin Jasarevic",
+            "email": "emin@kiwikiwi.se"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "statamic/cms": "^6.0",
+        "symfony/process": "^7.0",
+        "pbmedia/laravel-ffmpeg": "^8.7"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eminos\\StatamicVideoTools\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Eminos\\StatamicVideoTools\\Tests\\": "tests"
+        }
+    },
+    "keywords": [
+        "statamic",
+        "statamic-addon",
+        "video",
+        "encoding",
+        "ffmpeg",
+        "hls",
+        "adaptive-streaming",
+        "transcription",
+        "whisper",
+        "av1",
+        "poster",
+        "thumbnails"
+    ],
+    "extra": {
+        "statamic": {
+            "name": "Video Tools",
+            "description": "Automatic video encoding, HLS adaptive streaming, AI transcription, poster extraction, and animated CP thumbnails for Statamic."
+        },
+        "laravel": {
+            "providers": [
+                "Eminos\\StatamicVideoTools\\VideoToolsServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "pixelfear/composer-dist-plugin": true
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

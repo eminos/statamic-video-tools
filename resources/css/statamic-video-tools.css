@@ -1,0 +1,5 @@
+@source "../js/fieldtypes";
+@layer addon-theme, addon-utilities;
+@import "tailwindcss/theme.css" layer(addon-theme) source(none);
+@import "tailwindcss/utilities.css" layer(addon-utilities) source(none);
+@import "@statamic/cms/ui.css";
